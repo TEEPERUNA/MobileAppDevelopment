@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">PhoneApp</string>
+
+    <string name="first_name">First name</string>
+    <string name="enter_first_name">Enter first name</string>
+
+    <string name="last_name">Last name</string>
+    <string name="enter_last_name">Enter last name</string>
+
+    <string name="phone">Phone number</string>
+    <string name="enter_phone_number">Enter phone number</string>
+
+    <string name="comment">Comment</string>
+    <string name="enter_comment">Enter comment</string>
+
+    <string name="send">Send</string>
+    <string name="reset">Reset</string>
+</resources>
